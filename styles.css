@@ -1,0 +1,25 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    transition: 0.4s;
+}
+
+.login-card {
+    width: 350px;
+    border-radius: 15px;
+    animation: fadeIn 1s ease-in-out;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+}
+
+.dark-mode {
+    background: #121212;
+    color: white;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px);}
+    to { opacity: 1; transform: translateY(0);}
+}

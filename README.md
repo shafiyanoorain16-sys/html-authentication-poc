@@ -1,44 +1,66 @@
-HTML Authentication System
+\# HTML Authentication System (Styled)
 
 
 
-This project demonstrates a simple authentication flow using basic HTML pages.
+This project is a styled authentication system built using HTML, Bootstrap 5, and custom CSS.
 
 
 
-Pages Included:
+\## Features
 
-\- Login Page
+\- Login, Registration, Forgot Password, Reset Password, Dashboard
 
-\- Registration Page
+\- Bootstrap 5 responsive design
 
-\- Forgot Password Page
+\- Custom CSS styling
 
-\- Reset Password Page
+\- Dark mode toggle
 
-\- Dashboard
+\- Password show/hide feature
 
+\- Form validation
 
-
-Features:
-
-\- Simple navigation using anchor tags
-
-\- User-friendly structure
-
-\- Clear authentication flow
+\- Loading spinner
 
 
 
-How to Use:
-
-1\. Open login.html in a web browser.
-
-2\. Navigate using the links provided.
-
-3\. Test registration, password reset, and dashboard access.
+\## Screenshots
 
 
 
-This project is created as part of an academic assignment to understand basic HTML structure and page navigation.
+\### Login Page
+
+!\[Login](screenshots\_pages/login.png)
+
+
+
+\### Register Page
+
+!\[Register](screenshots\_pages/register.png)
+
+
+
+\### Forgot Password
+
+!\[Forgot](screenshots\_pages/forgot-password.png)
+
+
+
+\### Reset Password
+
+!\[Reset](screenshots\_pages/reset-password.png)
+
+
+
+\### Dashboard
+
+!\[Dashboard](screenshots\_pages/dashboard.png)
+
+
+
+\## How to Run
+
+1\. Open login.html in browser
+
+2\. Navigate through pages
 
